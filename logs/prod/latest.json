@@ -1,6 +1,6 @@
 {
   "trigger": "scheduled",
-  "generated_at": "2026-11-29T18:33:29.643027+00:00",
+  "generated_at": "2026-11-30T00:33:30.683927+00:00",
   "environment": "prod",
   "overall": "needs_attention",
   "coverage": "8/13 sources validated",
@@ -295,7 +295,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "snapshot_age_hours": 984.5,
+            "snapshot_age_hours": 990.5,
             "sla_hours": 15,
             "table_materialized_from_latest": true
           }
@@ -328,7 +328,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "snapshot_age_hours": 984.5,
+            "snapshot_age_hours": 990.5,
             "sla_hours": 15,
             "table_materialized_from_latest": true
           }
@@ -436,7 +436,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "age_hours": 389.5,
+            "age_hours": 395.5,
             "sla_hours": 12
           }
         },
