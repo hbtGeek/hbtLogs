@@ -1,6 +1,6 @@
 {
-  "trigger": "report_upload:vista",
-  "generated_at": "2026-12-02T16:39:05.969637+00:00",
+  "trigger": "report_upload:manpower_forecast",
+  "generated_at": "2026-12-02T16:39:16.843288+00:00",
   "environment": "prod",
   "overall": "needs_attention",
   "coverage": "8/13 sources validated",
