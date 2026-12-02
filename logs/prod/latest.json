@@ -1,11 +1,11 @@
 {
-  "trigger": "report_upload:manpower_forecast",
-  "generated_at": "2026-12-02T16:39:16.843288+00:00",
+  "trigger": "accounting_ingest",
+  "generated_at": "2026-12-02T18:04:15.182351+00:00",
   "environment": "prod",
   "overall": "needs_attention",
-  "coverage": "8/13 sources validated",
-  "source_count": 13,
-  "passed": 8,
+  "coverage": "9/14 sources validated",
+  "source_count": 14,
+  "passed": 9,
   "sources": [
     {
       "source": "jc_cost",
@@ -295,7 +295,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "snapshot_age_hours": 1054.6,
+            "snapshot_age_hours": 1056.0,
             "sla_hours": 15,
             "table_materialized_from_latest": true
           }
@@ -328,7 +328,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "snapshot_age_hours": 1054.6,
+            "snapshot_age_hours": 1056.0,
             "sla_hours": 15,
             "table_materialized_from_latest": true
           }
@@ -436,13 +436,35 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "age_hours": 459.5,
+            "age_hours": 461.0,
             "sla_hours": 12
           }
         },
         {
           "id": "smartsheet_eo.integrity",
           "name": "rows present, uniquely keyed, valid sheet_type",
+          "layer": "integrity",
+          "status": "pass"
+        }
+      ],
+      "flagged_jobs": [],
+      "discrepancy_count": 0
+    },
+    {
+      "source": "smartsheet_active",
+      "category": "api",
+      "status": "pass",
+      "summary": "2/2 checks passed",
+      "checks": [
+        {
+          "id": "smartsheet_active.freshness",
+          "name": "synced within 26h",
+          "layer": "freshness",
+          "status": "pass"
+        },
+        {
+          "id": "smartsheet_active.registry",
+          "name": "workspace registry present and classified",
           "layer": "integrity",
           "status": "pass"
         }
