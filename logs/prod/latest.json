@@ -1,6 +1,6 @@
 {
   "trigger": "scheduled",
-  "generated_at": "2026-12-01T18:33:27.915389+00:00",
+  "generated_at": "2026-12-02T00:33:23.546084+00:00",
   "environment": "prod",
   "overall": "needs_attention",
   "coverage": "8/13 sources validated",
@@ -295,7 +295,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "snapshot_age_hours": 1032.5,
+            "snapshot_age_hours": 1038.5,
             "sla_hours": 15,
             "table_materialized_from_latest": true
           }
@@ -328,7 +328,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "snapshot_age_hours": 1032.5,
+            "snapshot_age_hours": 1038.5,
             "sla_hours": 15,
             "table_materialized_from_latest": true
           }
@@ -436,7 +436,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "age_hours": 437.5,
+            "age_hours": 443.5,
             "sla_hours": 12
           }
         },
@@ -462,7 +462,7 @@
           "layer": "integrity",
           "status": "fail",
           "metrics": {
-            "active_mappings": 189,
+            "active_mappings": 191,
             "duplicate_entra_oid": 1,
             "duplicate_azure_email": 0
           }
