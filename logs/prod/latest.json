@@ -1,6 +1,6 @@
 {
   "trigger": "report_upload:vista",
-  "generated_at": "2026-12-02T15:59:39.567216+00:00",
+  "generated_at": "2026-12-02T16:01:56.156103+00:00",
   "environment": "prod",
   "overall": "needs_attention",
   "coverage": "8/13 sources validated",
