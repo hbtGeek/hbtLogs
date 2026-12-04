@@ -1,17 +1,17 @@
 {
   "trigger": "report_upload:vista",
-  "generated_at": "2026-12-04T17:09:38.301601+00:00",
+  "generated_at": "2026-12-04T17:11:47.918359+00:00",
   "environment": "prod",
   "overall": "needs_attention",
-  "coverage": "9/14 sources validated",
+  "coverage": "8/14 sources validated",
   "source_count": 14,
-  "passed": 9,
+  "passed": 8,
   "sources": [
     {
       "source": "jc_cost",
       "category": "upload",
-      "status": "pass",
-      "summary": "8/8 checks passed",
+      "status": "fail",
+      "summary": "7/8 checks passed \u00b7 4 discrepancies",
       "checks": [
         {
           "id": "jc_cost.provenance",
@@ -35,7 +35,10 @@
           "id": "jc_cost.fidelity",
           "name": "every value equals the file (verbatim)",
           "layer": "drift",
-          "status": "pass"
+          "status": "fail",
+          "metrics": {
+            "value_mismatches": 4
+          }
         },
         {
           "id": "jc_cost.totals",
@@ -62,8 +65,10 @@
           "status": "pass"
         }
       ],
-      "flagged_jobs": [],
-      "discrepancy_count": 0
+      "flagged_jobs": [
+        "534.0288"
+      ],
+      "discrepancy_count": 4
     },
     {
       "source": "pm_grid",
