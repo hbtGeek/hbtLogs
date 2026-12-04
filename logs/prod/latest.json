@@ -1,17 +1,17 @@
 {
   "trigger": "report_upload:vista",
-  "generated_at": "2026-12-04T17:11:47.918359+00:00",
+  "generated_at": "2026-12-04T17:31:54.280519+00:00",
   "environment": "prod",
   "overall": "needs_attention",
-  "coverage": "8/14 sources validated",
+  "coverage": "9/14 sources validated",
   "source_count": 14,
-  "passed": 8,
+  "passed": 9,
   "sources": [
     {
       "source": "jc_cost",
       "category": "upload",
-      "status": "fail",
-      "summary": "7/8 checks passed \u00b7 4 discrepancies",
+      "status": "pass",
+      "summary": "8/8 checks passed",
       "checks": [
         {
           "id": "jc_cost.provenance",
@@ -35,10 +35,7 @@
           "id": "jc_cost.fidelity",
           "name": "every value equals the file (verbatim)",
           "layer": "drift",
-          "status": "fail",
-          "metrics": {
-            "value_mismatches": 4
-          }
+          "status": "pass"
         },
         {
           "id": "jc_cost.totals",
@@ -65,10 +62,8 @@
           "status": "pass"
         }
       ],
-      "flagged_jobs": [
-        "534.0288"
-      ],
-      "discrepancy_count": 4
+      "flagged_jobs": [],
+      "discrepancy_count": 0
     },
     {
       "source": "pm_grid",
@@ -300,7 +295,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "snapshot_age_hours": 1103.1,
+            "snapshot_age_hours": 1103.4,
             "sla_hours": 15,
             "table_materialized_from_latest": true
           }
@@ -333,7 +328,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "snapshot_age_hours": 1103.1,
+            "snapshot_age_hours": 1103.4,
             "sla_hours": 15,
             "table_materialized_from_latest": true
           }
@@ -441,7 +436,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "age_hours": 508.1,
+            "age_hours": 508.4,
             "sla_hours": 12
           }
         },
