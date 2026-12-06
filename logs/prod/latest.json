@@ -1,11 +1,11 @@
 {
-  "trigger": "accounting_ingest",
-  "generated_at": "2026-12-06T18:04:14.650193+00:00",
+  "trigger": "scheduled",
+  "generated_at": "2026-12-06T18:33:26.181560+00:00",
   "environment": "prod",
   "overall": "needs_attention",
-  "coverage": "9/14 sources validated",
+  "coverage": "8/14 sources validated",
   "source_count": 14,
-  "passed": 9,
+  "passed": 8,
   "sources": [
     {
       "source": "jc_cost",
@@ -295,7 +295,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "snapshot_age_hours": 1152.0,
+            "snapshot_age_hours": 1152.5,
             "sla_hours": 15,
             "table_materialized_from_latest": true
           }
@@ -328,7 +328,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "snapshot_age_hours": 1152.0,
+            "snapshot_age_hours": 1152.5,
             "sla_hours": 15,
             "table_materialized_from_latest": true
           }
@@ -405,14 +405,18 @@
     {
       "source": "project_schedule",
       "category": "api",
-      "status": "pass",
-      "summary": "2/2 checks passed",
+      "status": "fail",
+      "summary": "1/2 checks passed",
       "checks": [
         {
           "id": "project_schedule.freshness",
           "name": "synced within 12h",
           "layer": "freshness",
-          "status": "pass"
+          "status": "fail",
+          "metrics": {
+            "age_hours": 12.5,
+            "sla_hours": 12
+          }
         },
         {
           "id": "project_schedule.integrity",
@@ -436,7 +440,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "age_hours": 557.0,
+            "age_hours": 557.5,
             "sla_hours": 12
           }
         },
