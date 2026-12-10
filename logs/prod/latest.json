@@ -1,11 +1,11 @@
 {
-  "trigger": "accounting_ingest",
-  "generated_at": "2026-12-10T06:04:25.924223+00:00",
+  "trigger": "scheduled",
+  "generated_at": "2026-12-10T06:33:26.085595+00:00",
   "environment": "prod",
   "overall": "needs_attention",
-  "coverage": "7/14 sources validated",
+  "coverage": "8/14 sources validated",
   "source_count": 14,
-  "passed": 7,
+  "passed": 8,
   "sources": [
     {
       "source": "jc_cost",
@@ -295,7 +295,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "snapshot_age_hours": 1236.0,
+            "snapshot_age_hours": 1236.5,
             "sla_hours": 15,
             "table_materialized_from_latest": true
           }
@@ -328,7 +328,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "snapshot_age_hours": 1236.0,
+            "snapshot_age_hours": 1236.5,
             "sla_hours": 15,
             "table_materialized_from_latest": true
           }
@@ -380,7 +380,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "age_hours": 12.0,
+            "age_hours": 12.5,
             "sla_hours": 12
           }
         },
@@ -440,7 +440,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "age_hours": 641.0,
+            "age_hours": 641.5,
             "sla_hours": 12
           }
         },
@@ -457,29 +457,20 @@
     {
       "source": "smartsheet_active",
       "category": "api",
-      "status": "fail",
-      "summary": "0/2 checks passed",
+      "status": "pass",
+      "summary": "2/2 checks passed",
       "checks": [
         {
           "id": "smartsheet_active.freshness",
           "name": "synced within 26h",
           "layer": "freshness",
-          "status": "fail",
-          "metrics": {
-            "sla_hours": 26
-          }
+          "status": "pass"
         },
         {
           "id": "smartsheet_active.registry",
           "name": "workspace registry present and classified",
           "layer": "integrity",
-          "status": "fail",
-          "metrics": {
-            "sheets_total": 0,
-            "sheets_real": 0,
-            "job_matched": 0,
-            "distinct_doc_types": 0
-          }
+          "status": "pass"
         }
       ],
       "flagged_jobs": [],
