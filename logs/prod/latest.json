@@ -1,6 +1,6 @@
 {
   "trigger": "report_upload:vista",
-  "generated_at": "2026-12-11T16:25:42.021809+00:00",
+  "generated_at": "2026-12-11T16:30:53.434383+00:00",
   "environment": "prod",
   "overall": "needs_attention",
   "coverage": "8/14 sources validated",
@@ -295,7 +295,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "snapshot_age_hours": 1270.3,
+            "snapshot_age_hours": 1270.4,
             "sla_hours": 15,
             "table_materialized_from_latest": true
           }
@@ -328,7 +328,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "snapshot_age_hours": 1270.3,
+            "snapshot_age_hours": 1270.4,
             "sla_hours": 15,
             "table_materialized_from_latest": true
           }
@@ -440,7 +440,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "age_hours": 675.3,
+            "age_hours": 675.4,
             "sla_hours": 12
           }
         },
