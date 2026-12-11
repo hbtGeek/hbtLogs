@@ -1,6 +1,6 @@
 {
-  "trigger": "report_upload:vista",
-  "generated_at": "2026-12-11T16:38:34.527097+00:00",
+  "trigger": "report_upload:manpower_forecast",
+  "generated_at": "2026-12-11T16:42:53.281956+00:00",
   "environment": "prod",
   "overall": "needs_attention",
   "coverage": "8/14 sources validated",
@@ -440,7 +440,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "age_hours": 675.5,
+            "age_hours": 675.6,
             "sla_hours": 12
           }
         },
