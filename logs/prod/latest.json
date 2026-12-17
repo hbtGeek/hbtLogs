@@ -1,11 +1,11 @@
 {
   "trigger": "report_upload:vista",
-  "generated_at": "2026-12-17T17:33:04.154001+00:00",
+  "generated_at": "2026-12-17T17:37:50.278155+00:00",
   "environment": "prod",
-  "overall": "error",
-  "coverage": "8/14 sources validated",
+  "overall": "needs_attention",
+  "coverage": "9/14 sources validated",
   "source_count": 14,
-  "passed": 8,
+  "passed": 9,
   "sources": [
     {
       "source": "jc_cost",
@@ -114,14 +114,44 @@
     {
       "source": "contract_profit",
       "category": "upload",
-      "status": "error",
-      "summary": "0/1 checks passed",
+      "status": "pass",
+      "summary": "6/6 checks passed",
       "checks": [
         {
-          "id": "contract_profit.run",
-          "name": "validator ran",
-          "layer": "integrity",
-          "status": "error"
+          "id": "contract_profit.provenance",
+          "name": "compared file is the one the app loaded",
+          "layer": "provenance",
+          "status": "pass"
+        },
+        {
+          "id": "contract_profit.row_count",
+          "name": "row count matches the file",
+          "layer": "drift",
+          "status": "pass"
+        },
+        {
+          "id": "contract_profit.coverage",
+          "name": "every file row is present in the app",
+          "layer": "drift",
+          "status": "pass"
+        },
+        {
+          "id": "contract_profit.fidelity",
+          "name": "every value equals the file (verbatim)",
+          "layer": "drift",
+          "status": "pass"
+        },
+        {
+          "id": "contract_profit.totals",
+          "name": "independent header-anchored totals match the app",
+          "layer": "groundedness",
+          "status": "pass"
+        },
+        {
+          "id": "contract_profit.freshness",
+          "name": "the newest uploaded file has been loaded into the app",
+          "layer": "freshness",
+          "status": "pass"
         }
       ],
       "flagged_jobs": [],
@@ -406,7 +436,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "age_hours": 820.4,
+            "age_hours": 820.5,
             "sla_hours": 12
           }
         },
