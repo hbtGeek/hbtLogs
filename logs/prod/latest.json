@@ -1,6 +1,6 @@
 {
-  "trigger": "accounting_ingest",
-  "generated_at": "2026-12-20T18:04:05.755225+00:00",
+  "trigger": "scheduled",
+  "generated_at": "2026-12-20T18:33:25.931266+00:00",
   "environment": "prod",
   "overall": "needs_attention",
   "coverage": "9/14 sources validated",
@@ -402,7 +402,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "age_hours": 893.0,
+            "age_hours": 893.5,
             "sla_hours": 12
           }
         },
