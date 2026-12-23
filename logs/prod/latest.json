@@ -1,11 +1,11 @@
 {
-  "trigger": "scheduled",
-  "generated_at": "2026-12-23T12:33:29.975213+00:00",
+  "trigger": "accounting_ingest",
+  "generated_at": "2026-12-23T18:04:08.389231+00:00",
   "environment": "prod",
   "overall": "needs_attention",
-  "coverage": "8/14 sources validated",
+  "coverage": "9/14 sources validated",
   "source_count": 14,
-  "passed": 8,
+  "passed": 9,
   "sources": [
     {
       "source": "jc_cost",
@@ -402,7 +402,7 @@
           "layer": "freshness",
           "status": "fail",
           "metrics": {
-            "age_hours": 959.5,
+            "age_hours": 965.0,
             "sla_hours": 12
           }
         },
@@ -419,29 +419,20 @@
     {
       "source": "smartsheet_active",
       "category": "api",
-      "status": "fail",
-      "summary": "0/2 checks passed",
+      "status": "pass",
+      "summary": "2/2 checks passed",
       "checks": [
         {
           "id": "smartsheet_active.freshness",
           "name": "synced within 26h",
           "layer": "freshness",
-          "status": "fail",
-          "metrics": {
-            "sla_hours": 26
-          }
+          "status": "pass"
         },
         {
           "id": "smartsheet_active.registry",
           "name": "workspace registry present and classified",
           "layer": "integrity",
-          "status": "fail",
-          "metrics": {
-            "sheets_total": 0,
-            "sheets_real": 0,
-            "job_matched": 0,
-            "distinct_doc_types": 0
-          }
+          "status": "pass"
         }
       ],
       "flagged_jobs": [],
